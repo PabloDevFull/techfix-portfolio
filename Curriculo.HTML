@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Currículo - Pablo Queiroz</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f4f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem 3rem;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 0;
+      color: #2c3e50;
+    }
+    h2 {
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 3px;
+      color: #3498db;
+      margin-top: 1.5rem;
+    }
+    h3 {
+      margin-top: 1rem;
+      color: #2c3e50;
+    }
+    p, li {
+      line-height: 1.6;
+    }
+    ul {
+      padding-left: 1.2rem;
+    }
+    .contact {
+      text-align: center;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+      color: #555;
+    }
+    section {
+      margin-bottom: 1.8rem;
+    }
+    @media (max-width: 600px) {
+      .container {
+        padding: 1rem 1.5rem;
+        margin: 1rem;
+      }
+    }
+    button {
+      background: #3498db;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 18px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-bottom: 20px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    button:hover {
+      background: #217dbb;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <button id="btn-pdf" onclick="gerarPDF()">Baixar em PDF</button>
+    <h1>Pablo Queiroz</h1>
+    <div class="contact">
+      <p>Analista e Desenvolvedor de Sistemas | Web Designer | Segurança da Informação</p>
+      <p>Telefone: (22) 99739-3078 | Email: <a href="mailto:pablodevfullstack@proton.me">pablodevfullstack@proton.me</a></p>
+      <p><a href="https://www.linkedin.com/in/pablo-queiroz-dev/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+
+    <section>
+      <h2>Sobre Mim</h2>
+      <p>
+        Sou formado em Análise e Desenvolvimento de Sistemas, com dois MBAs — um em Web Designer e outro em Segurança da Informação.
+        Tenho mais de 4 anos de experiência em desenvolvimento web, focando em soluções escaláveis, qualidade de código e UX.
+        Atualmente atuo na Minsait Brasil LTDA e como freelancer na 99Freelas desde 2020, entregando projetos personalizados de alta complexidade com integração de APIs, automações, e-commerce e apps multiplataforma.
+      </p>
+    </section>
+
+    <section>
+      <h2>Formação Acadêmica</h2>
+      <ul>
+        <li>MBA em Web Designer – Faculdade BookPlay – 2023</li>
+        <li>MBA em Segurança da Informação – Faculdade BookPlay – 2023</li>
+        <li>Análise e Desenvolvimento de Sistemas – Universidade Candido Mendes – 2023</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Experiência Profissional</h2>
+      <h3>Operador de Help Desk Júnior | Minsait Brasil LTDA | 2025 - Presente</h3>
+      <ul>
+        <li>Atendimento de Nível 1 (Help Desk) com foco em suporte técnico e resolução de incidentes.</li>
+        <li>Registro, acompanhamento e escalonamento de chamados em sistemas de Service Desk.</li>
+        <li>Suporte ao usuário em problemas de software, hardware e rede, garantindo a produtividade.</li>
+        <li>Gestão de tickets e cumprimento de SLAs em ambiente de alta pressão e criticidade.</li>
+      </ul>
+      <h3>Desenvolvedor Web | Freelancer (99Freelas) | 2020 - Presente</h3>
+      <ul>
+        <li>Desenvolvimento de soluções personalizadas como ferramentas de análise de mercado, automação de WhatsApp, micro-SaaS, apps de streaming e e-commerces premium.</li>
+        <li>Criação e manutenção de lojas virtuais com WordPress, WooCommerce e plataformas como Nuvem Shop.</li>
+        <li>Desenvolvimento de sistemas web e aplicativos escaláveis utilizando React Native, Node.js, MongoDB e MySQL.</li>
+        <li>Comunicação clara com clientes, entrega dentro do prazo e documentação detalhada.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Habilidades Técnicas</h2>
+      <ul>
+        <li>Linguagens & Frameworks: JavaScript, React, React Native, Node.js, Python, PHP, HTML5, CSS3, Bootstrap, Tailwind</li>
+        <li>CMS & E-commerce: WordPress, WooCommerce, Nuvem Shop, Shopify</li>
+        <li>Bancos de Dados: MongoDB, MySQL, PostgreSQL</li>
+        <li>APIs & Integrações: Google Analytics, OpenAI APIs (GPT, Whisper), Virtual Cast, Nuvem Shop API</li>
+        <li>Ferramentas & DevOps: Git, Docker, Firebase (Auth, Notifications), AWS, Heroku, Make.com, n8n</li>
+        <li>Outros: SEO, UX/UI Design, Automação, Segurança da Informação, LGPD, Gestão de Incidentes (ITIL)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Projetos Relevantes</h2>
+      <ul>
+        <li>Ferramenta de análise de mercado para Airbnb e Booking, com coleta de dados, estatísticas e dashboards interativos.</li>
+        <li>Automação WhatsApp para lembretes, integração com Google Calendar e inteligência artificial para análise de linguagem natural.</li>
+        <li>Aplicativo SaaS para controle de tempo e valores por hora, com painel de usuário e escalabilidade para micro-SaaS.</li>
+        <li>Plataforma multiplataforma (iOS/Android) para rádio ao vivo com sistema de pontos e interação em tempo real.</li>
+        <li>Desenvolvimento de lojas virtuais para públicos exigentes com checkout customizado e integração multi-gateway.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Idiomas</h2>
+      <ul>
+        <li>Português – Nativo</li>
+        <li>Espanhol – Avançado (leitura técnica e comunicação)</li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- SCRIPT: PDF Exportação Multi-página -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script>
+    function gerarPDF() {
+      const botao = document.getElementById("btn-pdf");
+      botao.style.display = "none";
+      const container = document.querySelector('.container');
+      html2canvas(container, { scale: 2 }).then((canvas) => {
+        const imgData = canvas.toDataURL('image/jpeg', 1.0);
+        const pdf = new window.jspdf.jsPDF('p', 'mm', 'a4');
+        const pageWidth = pdf.internal.pageSize.getWidth();
+        const pageHeight = pdf.internal.pageSize.getHeight();
+        const imgWidth = pageWidth;
+        const imgHeight = (canvas.height * imgWidth) / canvas.width;
+
+        let position = 0;
+        let remainingHeight = imgHeight;
+
+        // Adiciona a primeira página
+        pdf.addImage(imgData, 'JPEG', 0, position, imgWidth, Math.min(pageHeight, imgHeight));
+        remainingHeight -= pageHeight;
+        position -= pageHeight;
+
+        // Adiciona páginas extras se necessário
+        while (remainingHeight > 0) {
+          pdf.addPage();
+          pdf.addImage(imgData, 'JPEG', 0, position, imgWidth, imgHeight);
+          remainingHeight -= pageHeight;
+          position -= pageHeight;
+        }
+
+        pdf.save('curriculo-pablo-queiroz.pdf');
+        botao.style.display = "";
+      });
+    }
+  </script>
+</body>
+</html>
